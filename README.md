@@ -1,105 +1,77 @@
-<!--
-  README de perfil: Iván / Zarkuro
--->
-
 <div align="center">
-  <img src="./assets/banner.png" alt="Iván, Zarkuro: sistemas, infraestructura y automatización" width="100%" />
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3200&amp;pause=1200&amp;color=35BDB4&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=55&amp;lines=Entender+el+problema.;Resolver+con+criterio.;Automatizar+lo+repetitivo.;Aprender%2C+probar+y+mejorar." alt="Entender el problema. Resolver con criterio. Automatizar lo repetitivo." />
-  <br />
-  <img src="https://img.shields.io/badge/Experiencia-5%2B%20a%C3%B1os-176b75?style=flat-square" alt="Más de cinco años de experiencia" />
-  <img src="https://img.shields.io/badge/Enfoque-TI%20en%20entornos%20empresariales-334b63?style=flat-square" alt="Tecnologías de la información en entornos empresariales" />
-  <img src="https://img.shields.io/badge/Ubicaci%C3%B3n-M%C3%A9xico-176b75?style=flat-square" alt="México" />
+  <img src="./assets/banner.png" alt="Zarkuro — Iván Rodríguez, sistemas, infraestructura y automatización" width="100%" />
+  <h1>Iván Rodríguez · Zarkuro</h1>
+  <p><strong>Ingeniería, automatización y optimización tecnológica</strong></p>
+  <p>Ingeniería más allá del código.</p>
+  <p><a href="https://zarkuro.website/"><strong>Explorar mi portafolio profesional</strong></a> · México</p>
 </div>
 
-<br />
+## Sobre mí
 
-## 👋 Sobre mí
+Soy Iván, estudiante de Ingeniería en Sistemas Computacionales y desarrollador bajo la identidad **Zarkuro**. Cuento con más de cinco años de experiencia en tecnologías de la información en entornos empresariales, combinando desarrollo de software, soporte técnico, gestión de sistemas y automatización.
 
-Soy **Iván** y en el ámbito de la programación utilizo el nombre **Zarkuro**. Me formo en **Ingeniería en Sistemas Computacionales** y tengo más de cinco años de experiencia en tecnologías de la información.
+Mi enfoque parte de comprender cómo opera una organización, identificar sus necesidades y construir soluciones que sean útiles, verificables y mantenibles. Me interesa tanto desarrollar un sistema desde cero como adaptar una herramienta existente cuando representa una mejor solución.
 
-Gran parte de mi trabajo ha ocurrido **dentro de empresas, con usuarios reales y sistemas que necesitan seguir funcionando**: atender incidencias, diagnosticar fallas, mantener equipos y servicios, comprender procesos y proponer mejoras.
+## Áreas de trabajo
 
-Con el tiempo he conectado ese trabajo operativo con el **desarrollo de software y la automatización**. Me gusta moverme entre infraestructura, código y soporte porque, en la práctica, los problemas no vienen etiquetados por especialidad.
+| Área | Enfoque |
+|---|---|
+| Ingeniería de software | Aplicaciones web, sistemas de gestión y adaptación de plataformas abiertas. |
+| Automatización | Scripts, procesamiento de información, generación de documentos e informes. |
+| Infraestructura y redes | Windows, Linux, almacenamiento NAS, servicios web y laboratorios de conectividad. |
+| Operación y mantenimiento | Diagnóstico técnico, soporte a usuarios, mantenimiento preventivo y documentación. |
+| Análisis y experimentación | Análisis de datos, estadística aplicada, simulaciones y herramientas reproducibles. |
 
-> **Mi regla de trabajo:** entender el problema antes de elegir la herramienta.
+## Portafolio de proyectos
 
-## 🧭 Mi experiencia en entornos empresariales
+### Soluciones empresariales e intervenciones técnicas
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛠️ Soporte y atención a usuarios</h3>
-      <p>Diagnóstico y resolución de incidencias de hardware, software y operación diaria. Seguimiento de solicitudes, mantenimiento y atención directa a las personas que utilizan los sistemas.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🖥️ Infraestructura y servicios</h3>
-      <p>Trabajo con equipos, redes, servidores Windows y Linux, almacenamiento NAS, servicios web, accesos y entornos de operación. Investigo tanto el síntoma como su causa.</p>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🧩 Sistemas empresariales</h3>
-      <p>Mantenimiento, configuración y mejora de herramientas internas, aplicaciones web y bases de datos. Conozco el valor de adaptar una solución existente cuando resuelve mejor la necesidad.</p>
-    </td>
-    <td valign="top">
-      <h3>⚙️ Automatización y mejora continua</h3>
-      <p>Uso scripts y herramientas de desarrollo para reducir tareas manuales, facilitar diagnósticos y dar más claridad a procesos técnicos. Me interesan las soluciones que se puedan mantener.</p>
-    </td>
-  </tr>
-</table>
+| Proyecto | Alcance documentado | Tecnologías |
+|---|---|---|
+| **Sistema de gestión y catalogación de inmuebles patrimoniales** | Gestión de registros, generación de fichas y exportación de información geográfica. | PHP · Web · SVG · DOCX · GeoJSON |
+| **Análisis de tráfico FTP/FTPS y automatización de pruebas de red** | Configuración y revisión técnica de servicios de transferencia; laboratorio independiente de conectividad y análisis de tráfico. | Docker · Linux · Wireshark · Python |
+| **Recuperación de código Python e ingeniería inversa de aplicaciones empaquetadas** | Recuperación parcial de componentes y laboratorio independiente de inspección y diagnóstico de ejecutables propios. | Python · PyInstaller · Pruebas automatizadas |
+| **[Sistema integral de gestión y automatización de operaciones inmobiliarias](https://zarkuro.website/index.php/2026/12/28/sistema-integral-de-gestion-y-automatizacion-de-operaciones-inmobiliarias/)** | Adaptación de un CRM, gestión de inventario y generación de materiales comerciales; demostración local con datos ficticios. | EspoCRM · PHP · JavaScript · MariaDB · Docker |
+| **[Diagnóstico, optimización y automatización del mantenimiento de estaciones Windows](https://zarkuro.website/index.php/2026/12/30/diagnostico-optimizacion-y-automatizacion-del-mantenimiento-de-estaciones-windows/)** | Intervención profesional y desarrollo posterior de herramientas propias para diagnóstico y planificación de mantenimiento de solo lectura. | Windows · PowerShell · C# · Windows Forms |
 
-## 🔎 Cómo me gusta trabajar
+### Laboratorios de análisis y experimentación
 
-<p align="center">
-  <img src="https://img.shields.io/badge/01-Escuchar-203749?style=for-the-badge" alt="Paso 1: escuchar" />
-  <img src="https://img.shields.io/badge/02-Investigar-23586b?style=for-the-badge" alt="Paso 2: investigar" />
-  <img src="https://img.shields.io/badge/03-Resolver-166f73?style=for-the-badge" alt="Paso 3: resolver" />
-  <img src="https://img.shields.io/badge/04-Validar%20y%20mejorar-26495d?style=for-the-badge" alt="Paso 4: validar y mejorar" />
-</p>
+| Proyecto | Enfoque | Tecnologías |
+|---|---|---|
+| **Diseño experimental y simulación estadística del mantenimiento naval** | Modelado experimental, análisis de factores y simulación con datos sintéticos; alcance académico, no validación en campo. | Python · Excel · Estadística · Web |
+| **Estadística descriptiva y automatización inteligente del análisis de datos** | Laboratorio independiente de procesamiento, análisis descriptivo, calidad de datos y visualización. | Python · Excel · Web |
 
-No siempre hace falta escribir código. A veces la mejor solución es **corregir una configuración, ordenar un procedimiento, documentar algo confuso o evitar que una tarea se repita**. Prefiero una solución útil y comprensible antes que una complicada que solo impresione en una presentación.
+Los estudios de caso se presentan en [zarkuro.website](https://zarkuro.website/). Los repositorios técnicos se incorporarán a medida que superen la revisión de documentación, privacidad y licencias.
 
-## 🧰 Tecnologías con las que he trabajado
+## Tecnologías
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Windows-0078D4?style=flat-square&amp;logo=windows&amp;logoColor=white" alt="Windows" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" />
-  <img src="https://img.shields.io/badge/Synology-B5B5B6?style=flat-square&amp;logo=synology&amp;logoColor=111111" alt="Synology" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&amp;logo=php&amp;logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=flat-square&amp;logo=mariadb&amp;logoColor=white" alt="MariaDB" />
-  <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&amp;logo=wordpress&amp;logoColor=white" alt="WordPress" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&amp;logo=powershell&amp;logoColor=white" alt="PowerShell" />
-</div>
+| Desarrollo e información | Sistemas e infraestructura | Automatización y análisis |
+|---|---|---|
+| PHP · JavaScript · HTML · CSS | Windows · Linux | Python · PowerShell |
+| Laravel · WordPress · EspoCRM | Docker · NAS Synology | C# · Windows Forms |
+| MariaDB · SQL · JSON | Wireshark · FTP/FTPS | Excel · Estadística aplicada |
 
-<p align="center"><sub>Son herramientas que forman parte de mi experiencia, no una lista de cosas en las que me declaro experto.</sub></p>
+Estas tecnologías forman parte de mi experiencia práctica o de laboratorios documentados; no implican el mismo nivel de dominio en todas ellas.
 
-## 📚 Lo que sigo explorando
+## Cómo trabajo
 
-Actualmente dedico tiempo a **Python y automatización**, **ciberseguridad y OSINT**, **Linux e infraestructura** y el uso de **IA para construir herramientas prácticas**. Mi objetivo es profundizar, probar ideas y aplicar lo aprendido en situaciones reales.
+**Comprender → Diseñar → Implementar → Validar → Documentar → Mejorar**
 
-## 🧠 Un poco de mi personalidad
+- Analizar el problema y sus restricciones antes de elegir herramientas.
+- Priorizar soluciones útiles, mantenibles y acordes a las necesidades reales.
+- Utilizar pruebas y resultados observables para distinguir lo que funciona de lo que todavía requiere revisión.
+- Documentar decisiones, limitaciones y procedimientos.
+- Utilizar inteligencia artificial como apoyo al desarrollo, con revisión y validación técnica de los resultados.
 
-```ini
-[mi_forma_de_pensar]
-identidad_dev    = Zarkuro
-curiosidad       = investigar por qué funciona (o por qué falla)
-prioridad        = que sea útil para quien lo necesita
-mentalidad       = aprender, probar y corregir
-preferencia      = sistemas claros > soluciones innecesariamente complejas
-chistes          = malos
-```
+## Confidencialidad y evidencia
 
-<details>
-  <summary><b>📁 Algo que no se ve en un repositorio</b></summary>
-  <br />
-  Una parte importante de mi experiencia sucede en empresas y sistemas internos, donde no corresponde publicar código, configuraciones o datos de terceros. Este perfil habla también de ese trabajo: resolver problemas reales, colaborar con personas y mantener tecnología en funcionamiento.
-</details>
+Los proyectos contratados y las ampliaciones independientes de portafolio se distinguen expresamente. Los laboratorios utilizan datos ficticios o propios cuando la información original no puede publicarse. No distribuyo código, archivos o información confidencial de clientes sin autorización.
 
-<br />
+## Aprendizaje continuo
+
+Sigo profundizando en ingeniería de software, redes, Linux, automatización, infraestructura y ciberseguridad. Mi objetivo es integrar estas áreas para desarrollar soluciones cada vez más sólidas y reproducibles.
 
 <div align="center">
-  <sub><b>Zarkuro</b> · Tecnología con propósito, curiosidad y criterio.</sub>
+  <p><strong>ZARKURO</strong> · Ingeniería más allá del código.</p>
+  <p><a href="https://zarkuro.website/">Portafolio profesional</a></p>
 </div>
