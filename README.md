@@ -34,6 +34,10 @@ Mi enfoque parte de comprender cómo opera una organización, identificar sus ne
 | **[Sistema integral de gestión y automatización de operaciones inmobiliarias](https://zarkuro.website/index.php/2026/12/28/sistema-integral-de-gestion-y-automatizacion-de-operaciones-inmobiliarias/)** | Adaptación de un CRM, gestión de inventario y generación de materiales comerciales; demostración local con datos ficticios. | EspoCRM · PHP · JavaScript · MariaDB · Docker |
 | **[Diagnóstico, optimización y automatización del mantenimiento de estaciones Windows](https://zarkuro.website/index.php/2026/12/30/diagnostico-optimizacion-y-automatizacion-del-mantenimiento-de-estaciones-windows/)** | Intervención profesional y desarrollo posterior de herramientas propias para diagnóstico y planificación de mantenimiento de solo lectura. | Windows · PowerShell · C# · Windows Forms |
 
+**Repositorio técnico disponible:**
+
+- [Zarkuro Windows Diagnostic Toolkit](https://github.com/Ivan2827-1234/windows-diagnostic-toolkit) — Aplicación de escritorio en C# y herramientas PowerShell para diagnóstico y mantenimiento preventivo de Windows. Código abierto bajo licencia MIT.
+
 ### Laboratorios de análisis y experimentación
 
 | Proyecto | Enfoque | Tecnologías |
